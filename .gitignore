@@ -1,0 +1,11 @@
+.venv/
+lerobot/
+__pycache__/
+raw/
+data-*/
+outputs/
+*.csv
+*.db3
+*.mpg
+*.ts
+*.safetensors
